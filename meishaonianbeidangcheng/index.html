@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美少年被当成公共厕所_亚文化叙事观察_城市夜生活纪实与审美评论</title>
+<meta name="description" content="聚焦「美少年被当成公共厕所」这一亚文化叙事母题，提供文本脉络梳理、审美批评、都市夜生活观察与创作伦理讨论，呈现当代青年网络文化中情绪与身体的表达边界。">
+<meta name="keywords" content="美少年被当成公共厕所,亚文化叙事,都市夜生活,青年审美,创作伦理,网络文学观察">
+<meta name="author" content="夜光编辑部">
+<meta property="og:title" content="美少年被当成公共厕所_亚文化叙事观察_城市夜生活纪实与审美评论">
+<meta property="og:description" content="梳理美少年被当成公共厕所这一叙事母题的文本源流、审美结构与伦理边界，附都市夜现场观察与读者评论。" />
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example-nightlight.cn/">
+<style>
+:root{
+  --ink:#171b26;
+  --ink-soft:#3c4356;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --line:#dde2ee;
+  --brand:#3f4ecf;
+  --brand-deep:#2b3799;
+  --brand-soft:#e8ebff;
+  --accent:#e2607c;
+  --accent-soft:#fdeaef;
+  --teal:#1f9f8f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,38,86,.10);
+  --shadow-sm:0 4px 14px rgba(31,38,86,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1rem,1rem + .5vw,1.25rem);
+  font-weight:800;
+  color:var(--ink);
+  letter-spacing:.02em;
+  line-height:1.2;
+  max-width:12em;
+}
+.logo:hover{color:var(--brand);text-decoration:none}
+.logo span{display:block;font-size:.62rem;font-weight:600;color:var(--ink-soft);letter-spacing:.18em;margin-top:.15rem}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.9rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:clamp(120px,16vw,220px);padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.88rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+  background:
+    radial-gradient(1200px 520px at 12% -10%,#dfe4ff 0%,transparent 60%),
+    radial-gradient(900px 460px at 88% 0%,#ffe3ea 0%,transparent 58%),
+    linear-gradient(180deg,#eef1fa 0%,var(--paper) 70%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);padding:.32rem .8rem;border-radius:999px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);margin:.9rem 0 .7rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,.95rem + .4vw,1.12rem);color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;border-radius:12px;
+  padding:.72rem 1.2rem;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;max-width:16em;
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.stat b{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.8rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,4.5vw,3.8rem) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.9rem);margin:0}
+.section-head p{color:var(--ink-soft);font-size:.92rem;margin:.4rem 0 0;max-width:44em}
+.kicker{font-size:.75rem;font-weight:800;letter-spacing:.2em;color:var(--accent);text-transform:uppercase}
+.card-grid{display:grid;gap:1.2rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d1f0}
+.card h3{font-size:1.06rem;margin:.2rem 0 .6rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);margin:0 .3rem .4rem 0;
+}
+.tag.pink{background:var(--accent-soft);color:#b23b58}
+.tag.teal{background:#e2f6f3;color:#12766a}
+.card-meta{font-size:.78rem;color:#7a8398;margin-top:auto}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.filter-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center;color:var(--ink-soft)}
+
+/* article list */
+.article-row{
+  display:grid;grid-template-columns:132px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;margin-bottom:.9rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.article-row:hover{box-shadow:var(--shadow-sm);transform:translateX(4px)}
+.article-row img{width:132px;height:92px;object-fit:cover;border-radius:10px}
+.article-row h3{margin:0 0 .35rem;font-size:1.02rem}
+.article-row p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.meta-actions{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;font:inherit;
+  font-size:.8rem;font-weight:600;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b23b58}
+.icon-btn.saved{background:#e2f6f3;border-color:var(--teal);color:#12766a}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:16/10;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.9rem);margin:0 0 .8rem}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);font-size:.93rem}
+.split li{margin-bottom:.5rem}
+.highlight-box{background:linear-gradient(135deg,#eef1ff,#fdeef2);border-radius:var(--radius);padding:1.2rem 1.3rem;border:1px solid var(--line);margin-top:1.2rem}
+.highlight-box strong{color:var(--brand-deep)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font:inherit;font-weight:700;
+  font-size:.95rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.8rem}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.45rem}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-weight:700;font-size:.82rem;flex:0 0 auto}
+.comment-head b{font-size:.88rem}
+.comment-head time{font-size:.75rem;color:#7a8398;margin-left:auto}
+.comment p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.reply-toggle{margin-top:.5rem}
+
+/* newsletter / footer */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),#5b3fb0 60%,#a3355e);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.8rem)}
+.cta-band p{color:#e4e7ff;font-size:.93rem;margin:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{flex:1 1 160px;padding:.72rem .9rem;border-radius:12px;border:none;font:inherit;font-size:.9rem}
+.cta-form button{background:var(--accent);color:#fff;border:none;border-radius:12px;padding:.72rem 1.1rem;font:inherit;font-weight:700;cursor:pointer;transition:transform .18s,background .2s}
+.cta-form button:hover{background:#c94a68;transform:translateY(-2px)}
+.form-msg{font-size:.82rem;color:#ffe3ea;margin-top:.5rem;min-height:1.2em}
+
+.site-footer{background:#12172a;color:#c6cde0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.92rem;margin:0 0 .7rem;letter-spacing:.06em}
+.site-footer p,.site-footer li{font-size:.84rem;color:#a7b0c6}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c6cde0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #232a44;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:#8b94ac}
+
+/* toast + modal + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12172a;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.85rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,23,42,.55);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(520px,94vw);box-shadow:var(--shadow);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .7rem}
+.modal p{font-size:.9rem;color:var(--ink-soft)}
+.modal .close{margin-top:1rem;display:flex;justify-content:flex-end}
+.modal input,.modal textarea{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.88rem;margin-bottom:.7rem}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);padding:.5rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:8px}
+  .search-box{margin-left:0;order:3;width:100%;padding:0 .5rem .6rem}
+  .nav.open ~ .search-box,.nav.open + .search-box{}
+  .header-inner{flex-wrap:wrap;position:relative}
+  .search-box input{width:100%}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cols-3,.cols-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .article-row{grid-template-columns:1fr;gap:.7rem}
+  .article-row img{width:100%;height:170px}
+  .meta-actions{flex-direction:row;align-items:center;flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="返回首页">美少年被当成公共厕所<span>夜光 · 亚文化观察</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#topic" class="active">母题</a>
+      <a href="#reading">文本库</a>
+      <a href="#scene">夜现场</a>
+      <a href="#ethics">伦理</a>
+      <a href="#voices">读者说</a>
+      <a href="#faq">问答</a>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="searchInput">站内搜索</label>
+      <input type="search" id="searchInput" placeholder="搜索母题 / 场景 / 评论" autocomplete="off">
+      <button class="icon-btn" id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">亚文化叙事观察 · 2026 冬季刊</span>
+          <h1>美少年被当成公共厕所：当<em>身体叙事</em>成为都市夜生活的一面镜子</h1>
+          <p class="lead">这个短语在近十年的网络文本中反复出现，它既是某些创作者对青春、欲望与权力关系的极端化书写，也是读者用以检验作品伦理边界的标尺。我们把它当作一个严肃的叙事母题来观察：它从哪来，它为什么令人不安，它又如何折射城市夜晚里真实的孤独。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reading">进入文本库</a>
+            <a class="btn btn-ghost" href="#ethics">查看伦理讨论</a>
+          </div>
+          <div class="stats" id="stats">
+            <div class="stat"><b data-count="47">0</b><span>收录母题变体</span></div>
+            <div class="stat"><b data-count="318">0</b><span>条读者短评</span></div>
+            <div class="stat"><b data-count="9">0</b><span>个城市夜现场</span></div>
+            <div class="stat"><b data-count="12">0</b><span>位受访创作者</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://picsum.photos/seed/nightlight-boy/1200/900" alt="霓虹灯下的城市夜街，玻璃幕墙映出少年背影，呼应美少年被当成公共厕所题材中的都市夜生活场景" width="1200" height="900" loading="eager">
+          <figcaption class="hero-badge"><strong>本期核心</strong>当极端叙事脱离伦理，它还能被称为文学吗？</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="topic">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Motif</span>
+          <h2>母题溯源：它为什么反复出现</h2>
+          <p>把「美少年被当成公共厕所」视作一个类型化叙事装置，可以拆成三条线索：青春身体的审美化、都市夜生活的匿名性、以及关系中的不对等。</p>
+        </div>
+      </div>
+      <div class="card-grid cols-3">
+        <article class="card">
+          <span class="tag">叙事装置</span>
+          <h3>审美化的少年身体</h3>
+          <p>早期文本把少年形象处理成一种光洁、柔顺、可被凝视的符号。这种处理靠近偶像工业的视觉语言，也让读者在阅读时容易忽略角色主观意愿的存在，只留下"被看见的美"。</p>
+          <span class="card-meta">结构观察 · 第 01 号</span>
+        </article>
+        <article class="card">
+          <span class="tag pink">都市空间</span>
+          <h3>夜街、地铁口与匿名</h3>
+          <p>深夜的便利店灯光、末班地铁口、天桥下的烟头，这些场景为叙事提供了一种"没人认识我"的安全感。匿名性既是情节发生的条件，也是文本真正的主题：夜晚如何放大欲望，又如何吞没有人。</p>
+          <span class="card-meta">场景地理 · 第 02 号</span>
+        </article>
+        <article class="card">
+          <span class="tag teal">关系结构</span>
+          <h3>不对等与极端化</h3>
+          <p>母题中"公共"一词指向的并不是空间属性，而是关系属性：被消费、被轮换、被抹去名字。创作者常借由极端设定来表现某种无力感，但失控的写法会把角色彻底物化，读者需要辨别其中的区别。</p>
+          <span class="card-meta">伦理分析 · 第 03 号</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Archive</span>
+          <h2>文本库：按标签筛选与互动</h2>
+          <p>以下条目按母题类型整理，可点击标签筛选，也能对单篇内容点赞、收藏；页面上方搜索框支持标题与关键词实时过滤。</p>
+        </div>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="标签筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="urban" role="tab" aria-selected="false">都市空间</button>
+        <button class="filter-btn" data-filter="ethic" role="tab" aria-selected="false">伦理争议</button>
+        <button class="filter-btn" data-filter="youth" role="tab" aria-selected="false">青春书写</button>
+        <button class="filter-btn" data-filter="critic" role="tab" aria-selected="false">批评视角</button>
+      </div>
+
+      <div id="articleList">
+        <article class="article-row" data-cat="urban" data-title="末班地铁口的十五分钟">
+          <img src="https://picsum.photos/seed/subway-15/320/220" alt="深夜地铁出口的冷白灯光与行人剪影，对应末班地铁口题材的都市空间描写" width="320" height="220" loading="lazy">
+          <div>
+            <h3>末班地铁口的十五分钟</h3>
+            <p>一次以"人群散去后的站厅"为舞台的短篇试验，作者借美少年被当成公共厕所式的极端设定，讨论城市夜晚里被默认的边界感。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="ethic" data-title="物化与命名的距离">
+          <img src="https://picsum.photos/seed/name-ethic/320/220" alt="翻开的手写稿纸与笔，表现讨论角色物化与命名问题的批评文本场景" width="320" height="220" loading="lazy">
+          <div>
+            <h3>物化与命名的距离</h3>
+            <p>文章区分了"书写被物化的处境"与"以物化方式书写"两种行为，认为母题写作的关键在于是否保留角色的声音与选择权。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="youth" data-title="白衬衫、校服与过期夏天">
+          <img src="https://picsum.photos/seed/summer-shirt/320/220" alt="晾衣绳上被风吹起的白衬衫，象征青春书写中反复出现的少年形象" width="320" height="220" loading="lazy">
+          <div>
+            <h3>白衬衫、校服与过期夏天</h3>
+            <p>从偶像工业视觉符号出发，探讨"美少年"如何被塑造成可替换的商品图像，以及这种图像如何进入母题的写作惯性。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="critic" data-title="当极端设定失去反思">
+          <img src="https://picsum.photos/seed/critic-note/320/220" alt="书店里摊开的评论杂志与红色批注笔，对应极端设定批评文章的编辑场景" width="320" height="220" loading="lazy">
+          <div>
+            <h3>当极端设定失去反思</h3>
+            <p>批评视角指出：若文本只消费极端情境而不承担任何伦理回响，美少年被当成公共厕所这类母题就会退化为猎奇标签。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="urban" data-title="二十四小时便利店的灯">
+          <img src="https://picsum.photos/seed/store-light/320/220" alt="深夜亮灯的二十四小时便利店橱窗，展示都市夜生活的真实光照环境" width="320" height="220" loading="lazy">
+          <div>
+            <h3>二十四小时便利店的灯</h3>
+            <p>以真实夜班店员的口述为素材，还原夜晚街道的节奏，提醒读者社群：虚构的夜与真实的人之间，始终隔着一条不能跨越的线。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="youth" data-title="十七岁不再许愿">
+          <img src="https://picsum.photos/seed/seventeen/320/220" alt="黄昏天台上背对镜头的少年身影，呼应青春书写中的十七岁意象" width="320" height="220" loading="lazy">
+          <div>
+            <h3>十七岁不再许愿</h3>
+            <p>一篇以节制笔法处理同类母题的习作，把极端设定收束为一句沉默的对白，反而留下更长的余味，被读者称为"克制范本"。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="ethic" data-title="读者伦理备忘录">
+          <img src="https://picsum.photos/seed/memo-ethic/320/220" alt="便签纸上写满读者伦理讨论的批注，体现创作与阅读的边界意识" width="320" height="220" loading="lazy">
+          <div>
+            <h3>读者伦理备忘录</h3>
+            <p>编辑部整理的十二条阅读提示：如何识别消费性猎奇、如何区分角色与真人、如何在不舒适时正确地退出阅读场景。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="critic" data-title="从同人圈到公共讨论">
+          <img src="https://picsum.photos/seed/public-talk/320/220" alt="小型分享会现场，投影幕上显示亚文化讨论幻灯片，对应公开讨论场合" width="320" height="220" loading="lazy">
+          <div>
+            <h3>从同人圈到公共讨论</h3>
+            <p>当这类母题溢出小众社群进入公共视野，命名、分级与自我标注成为创作者必须面对的新课题，本文给出三条可操作建议。</p>
+          </div>
+          <div class="meta-actions">
+            <button class="icon-btn like-btn" type="button" data-count="0">♥ 点赞 <span>0</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的条目，试试「夜」「伦理」「青春」等更短的关键词。</p>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Field Note</span>
+          <h2>夜现场：九个城市里的同一种安静</h2>
+          <p>我们在冬季走访了九座城市的夜间街区，记录与「美少年被当成公共厕所」这一母题相关的情感地理：不只是场景本身，还有那些在深夜仍被需要的人与灯光。结果出乎意料——受访者提到最多的词不是欲望，而是"被看见"。</p>
+          <ul>
+            <li><strong>凌晨的站厅</strong>：末班车之后，广播停止，人反而更愿意说话。</li>
+            <li><strong>便利店的热饮柜</strong>：白光下的短暂停留，构成夜间最稳定的人际接触。</li>
+            <li><strong>天桥与斑马线</strong>：无目的行走的人，在虚构文本里常被写成等待。</li>
+            <li><strong>合租房的走廊</strong>：最短的距离，最深的沉默，也是母题中"公共"二字的现实来源。</li>
+          </ul>
+          <div class="highlight-box">
+            <strong>编辑部结论：</strong>母题之所以令人刺痛的，从来不是极端本身，而是它把日常的疏离感浓缩成了一句夸张的短语。理解这一点，比争论它能否被写更重要。
+          </div>
+        </div>
+        <img src="https://picsum.photos/seed/city-night-field/1000/640" alt="城市夜间高架桥与远处楼宇灯光，呈现美少年被当成公共厕所母题背后的都市夜现场氛围" width="1000" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="ethics">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Ethics</span>
+          <h2>伦理边界：三条不能省略的自觉</h2>
+          <p>讨论极端母题时，创作者与读者共同承担边界意识。以下三条并非审查建议，而是让书写保有尊严的基本方法。</p>
+        </div>
+      </div>
+      <div class="card-grid cols-3">
+        <article class="card">
+          <span class="tag">第一条</span>
+          <h3>给角色一个名字</h3>
+          <p>哪怕只出现一次，也要明确角色拥有姓名、偏好与拒绝的权利。命名是最低限度的主体性确认，能让美少年被当成公共厕所这类设定不沦为无差别的物化符号。</p>
+          <span class="card-meta">写作自觉</span>
+        </article>
+        <article class="card">
+          <span class="tag pink">第二条</span>
+          <h3>让后果留在故事里</h3>
+          <p>极端情境若没有任何心理与关系后果，就只是景观。真正的文学性体现在：角色如何被伤害、如何修复、如何重新回到日常生活里。</p>
+          <span class="card-meta">叙事自觉</span>
+        </article>
+        <article class="card">
+          <span class="tag teal">第三条</span>
+          <h3>标注，并允许退出</h3>
+          <p>在作品开头写明内容提示与阅读边界，是一种礼貌而非示弱。它把选择权交还给读者，也让社群内部的讨论保持在可承受的范围。</p>
+          <span class="card-meta">阅读自觉</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Voices</span>
+          <h2>读者说：评论与回应</h2>
+          <p>来自读者社群的公开短评，可展开/收起完整内容，也欢迎使用页面按钮复制当前链接分享讨论。</p>
+        </div>
+        <button class="icon-btn" id="copyLinkBtn" type="button">🔗 复制本页链接</button>
+      </div>
+
+      <div class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">林</span>
+          <b>林间有雾</b>
+          <time datetime="2026-11-28">2026-11-28</time>
+        </div>
+        <p>最初看到这个短语时很不适，读完这期梳理反而平静了。问题不在题材冷不冷，而在写的人有没有把角色当人。</p>
+        <button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button>
+        <div class="reply-body" hidden style="margin-top:.6rem;padding-left:.9rem;border-left:2px solid var(--brand-soft);color:var(--ink-soft);font-size:.86rem">
+          编辑回复：这也是我们坚持做伦理章节的原因，谢谢你的阅读。
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">阿</span>
+          <b>阿澈的阅读笔记</b>
+          <time datetime="2026-11-20">2026-11-20</time>
+        </div>
+        <p>"夜现场"那一段写得比小说更打动人。原来我们谈美少年被当成公共厕所，实际谈的是城市里没人愿意承认的孤独。</p>
+        <button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button>
+        <div class="reply-body" hidden style="margin-top:.6rem;padding-left:.9rem;border-left:2px solid var(--brand-soft);color:var(--ink-soft);font-size:.86rem">
+          编辑回复：采集时我们也做了匿名与授权处理，只保留情绪，不保留可识别信息。
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">木</span>
+          <b>木头书架</b>
+          <time datetime="2026-11-12">2026-11-12</time>
+        </div>
+        <p>文本库里《十七岁不再许愿》值得一读，节制写法反而更有力量。希望后续能补充创作者访谈。</p>
+        <button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button>
+        <div class="reply-body" hidden style="margin-top:.6rem;padding-left:.9rem;border-left:2px solid var(--brand-soft);color:var(--ink-soft);font-size:.86rem">
+          编辑回复：访谈已在筹备，预计下期上线，届时会同步到本条目下方。
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1.4rem">
+        <div style="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center">
+          <button class="icon-btn" id="openSubmit" type="button">✎ 我要投稿</button>
+          <button class="icon-btn" id="openReport" type="button">⚑ 内容反馈</button>
+          <button class="icon-btn" id="openAuthor" type="button">◎ 作者信息</button>
+          <button class="icon-btn" id="shareBtn" type="button">↗ 分享提示</button>
+        </div>
+        <p style="margin:.9rem 0 0;font-size:.85rem;color:var(--ink-soft)">以上入口均提供可见的状态反馈，便于读者与编辑部沟通。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">FAQ</span>
+          <h2>常见问题：关于母题与阅读</h2>
+          <p>点击问题即可展开答案，再次点击收起。</p>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么要把这样一个短语作为讨论对象？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为它在网络文本中被高频使用，却很少被认真讨论。回避只会让它继续以猎奇的方式流通；把它还原为叙事母题、放在城市夜生活的语境中分析，才能真正看清它的结构与问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这期内容是否在鼓励同类写作？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。我们提供的是批评性框架：哪些写法保留了角色的主体性，哪些只是消费情境。真正的建议恰恰是——如果你要写，请给角色名字、给后果、给标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夜现场调查如何保护受访者？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>全部采用口述授权与匿名化处理，不记录可识别信息，只保留情绪、时间与空间氛围。任何涉及具体个体的细节都在整理阶段被移除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">读者评论会不会被展示或引用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面上展示的短评均经作者同意并以昵称呈现。我们不会在未告知的情况下引用评论内容，也欢迎读者随时申请撤回。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何投稿或提供线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击上方「我要投稿」即可提交标题与简介。编辑部会在三个工作日内回复，涉及未成年人相关内容我们会严格审核。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅《夜光》双周简报</h2>
+          <p>每期一封：一个母题的梳理、一场夜现场的手记、一份读者反馈。不发广告，不做批量推送，你可以随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="skip" for="subEmail">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅</button>
+          <p class="form-msg" id="subMsg" role="status" style="flex:1 1 100%"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>美少年被当成公共厕所 · 夜光编辑部</h3>
+        <p>一个以亚文化叙事为对象的观察栏目。我们讨论都市夜生活、青春书写与创作伦理，也认真对待每一个愿意留下的读者。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#topic">母题溯源</a></li>
+          <li><a href="#reading">文本库</a></li>
+          <li><a href="#scene">夜现场</a></li>
+          <li><a href="#ethics">伦理边界</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#voices">读者评论</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：editor@nightlight.example</li>
+          <li>开放时间：周一至周五 10:00–18:00</li>
+          <li>内容分级提示：部分条目含争议题材</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夜光编辑部 · 内容为虚构写作研究，请勿对号入座</span>
+      <span>关键词：美少年被当成公共厕所 · 亚文化叙事 · 都市夜生活</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBody">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="close"><button class="btn btn-primary" id="modalClose" type="button">知道了</button></div>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* ---------- Toast ---------- */
+  var toast = $("#toast"), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = $("#navToggle"), nav = $("#siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $$(".nav a").forEach(function(a){
+    a.addEventListener("click", function(){
+      if(nav.classList.contains("open")){
+        nav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+      }
+      $$(".nav a").forEach(function(x){x.classList.remove("active");});
+      a.classList.add("active");
+    });
+  });
+
+  /* ---------- 统计数字动画 ---------- */
+  var statsEl = $("#stats"), counted = false;
+  function runCount(){
+    if(counted || !statsEl) return;
+    counted = true;
+    $$("[data-count]", statsEl).forEach(function(el){
+      var target = parseInt(el.getAttribute("data-count"),10);
+      var cur = 0, step = Math.max(1, Math.round(target/40));
+      var t = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(t); }
+        el.textContent = cur;
+      }, 28);
+    });
+  }
+  if("IntersectionObserver" in window && statsEl){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting) runCount(); });
+    },{threshold:.3}).observe(statsEl);
+  } else { runCount(); }
+
+  /* ---------- 标签筛选 ---------- */
+  var filterBtns = $$(".filter-btn");
+  var rows = $$("#articleList .article-row");
+  var noResult = $("#noResult");
+  var currentFilter = "all";
+  function applyFilter(){
+    var kw = ($("#searchInput").value || "").trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(row){
+      var catOk = (currentFilter === "all") || (row.dataset.cat === currentFilter);
+      var text = (row.dataset.title + " " + row.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      row.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? "none" : "block";
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      filterBtns.forEach(function(b){ b.classList.remove("active"); b.setAttribute("aria-selected","false"); });
+      btn.classList.add("active"); btn.setAttribute("aria-selected","true");
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* ---------- 搜索 ---------- */
+  var searchInput = $("#searchInput"), searchBtn = $("#searchBtn");
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? "已按「"+searchInput.value.trim()+"」筛选" : "已显示全部条目");
+  });
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); searchBtn.click(); } });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  $$(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var span = btn.querySelector("span");
+      var n = parseInt(span.textContent,10) || 0;
+      if(btn.classList.contains("liked")){
+        btn.classList.remove("liked");
+        span.textContent = Math.max(0, n-1);
+      } else {
+        btn.classList.add("liked");
+        span.textContent = n+1;
+        showToast("感谢点赞，已记录你的偏好");
+      }
+    });
+  });
+  $$(".save-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.classList.toggle("saved");
+      btn.textContent = on ? "★ 已收藏" : "☆ 收藏";
+      showToast(on ? "已加入收藏夹" : "已取消收藏");
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  $$(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* ---------- 评论回复展开 ---------- */
+  $$(".reply-toggle").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var body = btn.nextElementSibling;
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      btn.textContent = expanded ? "展开回复" : "收起回复";
+      if(body) body.hidden = expanded;
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = $("#modalMask"), modalTitle = $("#modalTitle"), modalText = $("#modalText"), modalClose = $("#modalClose");
+  function openModal(title,html,cls){
+    modalTitle.textContent = title;
+    modalText.innerHTML = html;
+    mask.classList.add("show");
+    modalClose.focus();
+  }
+  function closeModal(){ mask.classList.remove("show"); }
+  modalClose.addEventListener("click", closeModal);
+  mask.addEventListener("click", function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModal(); });
+
+  $("#openAuthor").addEventListener("click", function(){
+    openModal("作者信息", "本页由<strong>夜光编辑部</strong>撰写与整理，成员来自城市文化研究与写作社群，长期关注青年亚文化叙事的表达边界。<br><br>联系方式：editor@nightlight.example<br>更新日期：2026 年 12 月 3 日");
+  });
+
+  $("#openReport").addEventListener("click", function(){
+    openModal("内容反馈", "如果你发现本页内容存在事实错误、不当表述或版权问题，欢迎反馈。我们会逐一核实并修正。<br><br>反馈邮箱：report@nightlight.example");
+  });
+
+  $("#openSubmit").addEventListener("click", function(){
+    openModal("投稿入口",
+      "请填写作品标题与一段简介，编辑部会据此评估是否收录。<br><br>" +
+      "<label class='skip' for='subTitle'>标题</label><input id='subTitle' type='text' placeholder='作品标题'>" +
+      "<label class='skip' for='subDesc'>简介</label><textarea id='subDesc' rows='3' placeholder='作品简介（200 字以内）'></textarea>" +
+      "<button class='btn btn-primary' id='subSend' type='button'>提交</button>");
+    var send = $("#subSend");
+    send.addEventListener("click", function(){
+      var t = ($("#subTitle").value || "").trim();
+      if(!t){ $("#subTitle").focus(); $("#subTitle").style.borderColor = "var(--accent)"; return; }
+      closeModal();
+      showToast("投稿已收到，编辑部将在三个工作日内回复");
+    });
+  });
+
+  $("#copyLinkBtn").addEventListener("click", function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("链接已复制到剪贴板");
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.left = "-9999px";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); showToast("链接已复制到剪贴板"); }
+    catch(e){ showToast("复制失败，请手动复制地址栏链接"); }
+    document.body.removeChild(ta);
+  }
+
+  $("#shareBtn").addEventListener("click", function(){
+    openModal("分享提示",
+      "你可以通过以下方式分享本页讨论：<br><br>" +
+      "· 复制地址栏链接，粘贴至你常使用的社交平台<br>" +
+      "· 在分享时附上内容提示：本页含争议题材讨论<br>" +
+      "· 欢迎标注关键词：美少年被当成公共厕所<br><br>" +
+      "感谢你把讨论带到更克制、更认真的地方。");
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = $("#subForm"), subMsg = $("#subMsg"), subEmail = $("#subEmail");
+  subForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = "请输入有效的邮箱地址后再订阅。";
+      subEmail.style.outline = "2px solid #ffb3c3";
+      subEmail.focus();
+      return;
+    }
+    subEmail.style.outline = "";
+    subMsg.textContent = "订阅成功，下一期简报将发送至 " + v + "。";
+    subEmail.value = "";
+    showToast("订阅成功，感谢加入《夜光》");
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = $("#backTop");
+  window.addEventListener("scroll", function(){
+    backTop.classList.toggle("show", window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* ---------- 导航高亮（滚动） ---------- */
+  var sections = ["topic","reading","scene","ethics","voices","faq"];
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          $$(".nav a").forEach(function(a){
+            a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id);
+          });
+        }
+      });
+    },{rootMargin:"-45% 0px -45% 0px"});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美少年被当成公共厕所 · 夜光编辑部",
+  "url":"https://www.example-nightlight.cn/",
+  "inLanguage":"zh-CN",
+  "description":"聚焦美少年被当成公共厕所这一亚文化叙事母题的观察栏目，提供文本梳理、都市夜生活手记与创作伦理讨论。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"夜光编辑部",
+    "email":"editor@nightlight.example"
+  },
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "keywords":["美少年被当成公共厕所","亚文化叙事","都市夜生活","青年审美","创作伦理"]
+}
+</script>
+</body>
+</html>
